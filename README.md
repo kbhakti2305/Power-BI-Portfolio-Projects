@@ -12,7 +12,7 @@ Welcome to my **Power BI Portfolio**, a collection of end-to-end analytics proje
 | 2 | Retail Performance Dashboard | Sales & Profit Analytics | Interactive Power BI dashboard analyzing retail sales and profitability with YoY comparison across sport, region, brand and product type. | [GitHub](https://github.com/kbhakti2305/Power-BI-Portfolio-Projects/tree/main/Retail%20Performance%20Dashboard) |
 | 3 | Finance Analytics Dashboard | Finance Analytics | Interactive Power BI dashboard analyzing transactions, customer segments, fees and tax with YoY comparison. | [GitHub](https://github.com/kbhakti2305/Power-BI-Portfolio-Projects/tree/main/Finance%20Analytics%20Dashboard) |
 | 4 | Logistics Operations Dashboard | Logistics Analytics | Interactive Power BI dashboard analyzing orders, on-time delivery, CSAT and delays across hubs, drivers and vehicles. | [GitHub](https://github.com/kbhakti2305/Power-BI-Portfolio-Projects/tree/main/Logistics%20Operations%20Dashboard) |
-| 5 | Coming Soon | Power BI Analytics | Upcoming project | — |
+| 5 | Bank Loan Analysis Dashboard | Banking & Risk Analytics | Interactive Power BI dashboard analyzing loan applications, funded amounts, repayments and good vs bad loan risk. | [GitHub](https://github.com/kbhakti2305/Power-BI-Portfolio-Projects/tree/main/Bank%20Loan%20Analysis%20Dashboard) |
 
 ---
 
