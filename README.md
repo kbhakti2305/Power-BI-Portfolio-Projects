@@ -9,7 +9,7 @@ Welcome to my **Power BI Portfolio**, a collection of end-to-end analytics proje
 | # | Project | Area | Main Deliverable | Repository |
 |---|---------|------|------------------|------------|
 | 1 | Insurance Risk & Claims Analysis | Insurance Analytics | Dashboard for policyholder demographics, claim analysis, and risk exposure insights | [GitHub](https://github.com/kbhakti2305/Power-BI-Portfolio-Projects/tree/main/01_Insurance%20Risk%20%26%20Claims%20Analysis) |
-| 2 | Retail Performance Dashboard | Sales & Profit Analytics | Interactive Power BI dashboard analyzing retail sales and profitability with YoY comparison across sport, region, brand and product type. | [GitHub](https://github.com/kbhakti2305/Power-BI-Portfolio-Projects/tree/main/Retail%20Performance%20Dashboard) |
+| 2 | Retail sales Performance Dashboard | Sales & Profit Analytics | Interactive Power BI dashboard analyzing retail sales and profitability with YoY comparison across sport, region, brand and product type. | [GitHub](https://github.com/kbhakti2305/Power-BI-Portfolio-Projects/tree/main/Retail%20Performance%20Dashboard) |
 | 3 | Finance Analytics Dashboard | Finance Analytics | Interactive Power BI dashboard analyzing transactions, customer segments, fees and tax with YoY comparison. | [GitHub](https://github.com/kbhakti2305/Power-BI-Portfolio-Projects/tree/main/Finance%20Analytics%20Dashboard) |
 
 
