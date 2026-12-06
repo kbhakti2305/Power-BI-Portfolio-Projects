@@ -7,6 +7,18 @@ An end-to-end, 5-page Power BI report that tracks sales, profitability, store pe
 
 ---
 
+## Key Insights
+
+- The business generated about **₹121M net sales** with a **~39% gross margin** over the period.
+- YTD net sales are up **24%** on the same period last year, with margin improving slightly.
+- **Hiking** is the largest sport by sales, followed by Badminton and Cricket.
+- **South** is the largest region (about 32% of YTD sales); **Central** is the smallest (about 5%).
+- Sales are spread evenly across the top stores (Bengaluru, New Delhi, Mumbai, Kolkata and Pune), each contributing about ₹7.7M–₹8.2M.
+- **Standard-format** stores contribute most of the sales (₹73M vs ₹48M for Large Format), while margins are similar across formats.
+- **Performance-tier** products generate the highest sales and gross profit, ahead of Active and Essential tiers.
+
+---
+
 ## Report Preview
 
 | Data Model | Sales & Profitability Overview |
@@ -62,8 +74,10 @@ This report turns 84,000 sales transactions into an interactive dashboard that a
 ## 3. Report Pages
 
 ### 3.1 Sales & Profitability Overview
-High-level view of business health.
 
+**What this page is for:** This is the main page of the report and gives a quick health check of the business. It answers three simple questions: how much did we sell, how much profit did we make, and how does this compare with the same period last year? The cards at the top show the headline numbers with last-year comparison, and the charts below show which months, sports, products, regions and stores contribute the most. Use the filters on the left to look at a specific year, date range, product or store.
+
+**Key visuals**
 - YTD KPI cards with previous-year (PYTD) and YoY comparison: Net Sales, Gross Profit, Gross Margin %, Units Sold, Orders, AOV
 - Net Sales trend by year and month
 - Net Sales and Gross Profit by Sport
@@ -74,26 +88,33 @@ High-level view of business health.
 ![Sales & Profitability Overview](Sales%20%26%20Profitability%20Overview.png)
 
 ### 3.2 Actuals By Month
-Month-over-month store performance for the selected year.
 
-- Net Sales, Previous Month Net Sales, Difference and % Change for every month
+**What this page is for:** This page is used to track how sales move from one month to the next. For each store, it shows the month's Net Sales next to the previous month's sales, the difference in rupees and the % change. This makes it easy to spot which stores are growing and which are falling behind. With the field parameter, the same table can be switched to show Product, Sport, Region or State instead of Store, so users can analyse the data in different ways without opening another report. It is useful for monthly review meetings.
+
+**Key visuals**
+- Month-wise matrix: Net Sales, Previous Month Net Sales, Difference and % Change
 - Dynamic row dimension (Product, Sport, Region, State or Store) switched with a **field parameter**
 - Slicers: Year, Date range, Product, Store, Region
 
 ![Actuals By Month](Actuals%20By%20Month.png)
 
 ### 3.3 Actual Vs Budget
-Budget achievement analysis by Region, Year and Month.
 
+**What this page is for:** This page checks whether the business is meeting its sales targets. For each region, it compares actual Net Sales with the budget, month by month and year by year, and shows the Variance (Actual − Budget) and Variance %. A positive variance means sales beat the budget, and a negative one means a shortfall. Managers can use it to see which regions and months are ahead of or behind target, and where to focus. The budget in this project is simulated.
+
+**Key visuals**
 - Net Sales vs Budget, Variance and Variance % for each region
 - Year → Month drill-down in a matrix
-- Variance = Actual − Budget (positive means above budget)
+- Slicers: Year, Date range, Region
+- KPI cards: Net Sales, Budget, Variance, Variance %
 
 ![Actual Vs Budget](Actual%20Vs%20Budget.png)
 
 ### 3.4 Stores Overview
-Where the business performs best.
 
+**What this page is for:** This page shows how each of the 30 stores is performing. It compares stores on orders, units sold, Net Sales, Gross Profit and margin, so it is easy to see which stores are strong and which need attention. The map shows where sales come from by state, the treemap highlights the top 5 stores, and the format chart compares Standard and Large Format stores. It helps answer questions like "Which city sells the most?" and "Do bigger stores perform better?"
+
+**Key visuals**
 - Store performance table: Orders, Units, Net Sales, Gross Profit, Gross Margin %
 - Net Sales by State (map)
 - Net Sales and Gross Profit by Store Format (Standard vs Large Format)
@@ -103,8 +124,10 @@ Where the business performs best.
 ![Stores Overview](Stores%20Overview.png)
 
 ### 3.5 Products Overview
-Which products and tiers generate sales and profit.
 
+**What this page is for:** This page focuses on what the business sells. It lists all 240 products with their orders, units sold, Net Sales, Gross Profit and margin, so best sellers and high-margin products are easy to find. Users can filter by sport, product type, brand or product name. The tier chart compares Performance, Active and Essential products, and the top 5 chart shows the products that sell the most. It helps decide which products to promote and which to review.
+
+**Key visuals**
 - Product performance table: Orders, Units, Net Sales, Gross Profit, Gross Margin
 - Net Sales and Gross Profit by Product Tier (Performance, Active, Essential)
 - Top 5 products by Net Sales
@@ -114,19 +137,7 @@ Which products and tiers generate sales and profit.
 
 ---
 
-## 4. Key Insights
-
-- The business generated about **₹121M net sales** with a **~39% gross margin** over the period.
-- YTD net sales are up **24%** on the same period last year, with margin improving slightly.
-- **Hiking** is the largest sport by sales, followed by Badminton and Cricket.
-- **South** is the largest region (about 32% of YTD sales); **Central** is the smallest (about 5%).
-- Sales are spread evenly across the top stores (Bengaluru, New Delhi, Mumbai, Kolkata and Pune), each contributing about ₹7.7M–₹8.2M.
-- **Standard-format** stores contribute most of the sales (₹73M vs ₹48M for Large Format), while margins are similar across formats.
-- **Performance-tier** products generate the highest sales and gross profit, ahead of Active and Essential tiers.
-
----
-
-## 5. Key DAX Measures
+## 4. Key DAX Measures
 
 ```DAX
 Net Sales = SUM(sales[Net_Sales_INR])
@@ -155,7 +166,7 @@ DIVIDE([Net Sales] - [Previous Month Net Sales], [Previous Month Net Sales])
 
 ---
 
-## 6. Features
+## 5. Features
 
 - Page navigation buttons for easy movement between pages
 - Consistent layout, theme and filter panels across all pages
@@ -167,7 +178,7 @@ DIVIDE([Net Sales] - [Previous Month Net Sales], [Previous Month Net Sales])
 
 ---
 
-## 7. Skills Demonstrated
+## 6. Skills Demonstrated
 
 - Data modelling with a star schema and a shared dimension (Region)
 - Writing DAX for time intelligence, variance analysis and ranking
@@ -177,7 +188,7 @@ DIVIDE([Net Sales] - [Previous Month Net Sales], [Previous Month Net Sales])
 
 ---
 
-## 8. Repository Structure
+## 7. Repository Structure
 
 ```
 Retail Performance Dashboard/
@@ -192,7 +203,7 @@ Retail Performance Dashboard/
 
 ---
 
-## 10. Author
+## 9. Author
 
 **[Your Name]**
 Power BI / BI Developer
