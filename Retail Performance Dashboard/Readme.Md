@@ -205,6 +205,6 @@ Retail Performance Dashboard/
 
 ## 9. Author
 
-**[Your Name]**
+**[Bhakti N Kulkarni]**
 Power BI / BI Developer
-LinkedIn: [your-linkedin-url] · GitHub: [kbhakti2305](https://github.com/kbhakti2305)
+LinkedIn: [https://www.linkedin.com/in/bhakti-kulkarni-5aab201b7/] · GitHub: [kbhakti2305](https://github.com/kbhakti2305)
