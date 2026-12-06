@@ -11,15 +11,15 @@ An end-to-end, 5-page Power BI report that tracks sales, profitability, store pe
 
 | Sales & Profitability Overview | Actuals By Month |
 |:---:|:---:|
-| ![Sales & Profitability Overview](Sales___Profitability_Overview.png) | ![Actuals By Month](Actuals_By_Month.png) |
+| ![Sales & Profitability Overview](Sales%20%26%20Profitability%20Overview.png) | ![Actuals By Month](Actuals%20By%20Month.png) |
 
 | Actual Vs Budget | Stores Overview |
 |:---:|:---:|
-| ![Actual Vs Budget](Actual_Vs_Budget.png) | ![Stores Overview](Stores_Overview.png) |
+| ![Actual Vs Budget](Actual%20Vs%20Budget.png) | ![Stores Overview](Stores%20Overview.png) |
 
 | Products Overview | Data Model |
 |:---:|:---:|
-| ![Products Overview](Products_Overview.png) | ![Data Model](Data_Model__Semantic_Model_.png) |
+| ![Products Overview](Products%20Overview.png) | ![Data Model](Data%20Model%20%28Semantic%20Model%29.png) |
 
 ---
 
@@ -53,7 +53,7 @@ This report turns 84,000 sales transactions into an interactive dashboard that a
 - `store` → `sales` and `products` → `sales` (one-to-many)
 - `Region` → `store` and `Region` → `Budget` (one-to-many), so one Region slicer filters both actuals and budget
 
-![Data Model](Data_Model__Semantic_Model_.png)
+![Data Model](Data%20Model%20%28Semantic%20Model%29.png)
 
 > **Note:** The data and the budget are simulated for portfolio purposes. The budget was created by applying growth targets to prior-year sales, so the numbers do not represent a real company.
 
@@ -71,7 +71,7 @@ High-level view of business health.
 - Net Sales YTD share by Region
 - Store-wise sales and profit table
 
-![Sales & Profitability Overview](Sales___Profitability_Overview.png)
+![Sales & Profitability Overview](Sales%20%26%20Profitability%20Overview.png)
 
 ### 3.2 Actuals By Month
 Month-over-month store performance for the selected year.
@@ -80,7 +80,7 @@ Month-over-month store performance for the selected year.
 - Dynamic row dimension (Product, Sport, Region, State or Store) switched with a **field parameter**
 - Slicers: Year, Date range, Product, Store, Region
 
-![Actuals By Month](Actuals_By_Month.png)
+![Actuals By Month](Actuals%20By%20Month.png)
 
 ### 3.3 Actual Vs Budget
 Budget achievement analysis by Region, Year and Month.
@@ -89,7 +89,7 @@ Budget achievement analysis by Region, Year and Month.
 - Year → Month drill-down in a matrix
 - Variance = Actual − Budget (positive means above budget)
 
-![Actual Vs Budget](Actual_Vs_Budget.png)
+![Actual Vs Budget](Actual%20Vs%20Budget.png)
 
 ### 3.4 Stores Overview
 Where the business performs best.
@@ -100,7 +100,7 @@ Where the business performs best.
 - Top 5 stores by Net Sales (treemap)
 - Slicers: Year, Date, Region, State, Store, City
 
-![Stores Overview](Stores_Overview.png)
+![Stores Overview](Stores%20Overview.png)
 
 ### 3.5 Products Overview
 Which products and tiers generate sales and profit.
@@ -110,7 +110,7 @@ Which products and tiers generate sales and profit.
 - Top 5 products by Net Sales
 - Slicers: Year, Date, Product Name, Product Type, Sport, Brand Label
 
-![Products Overview](Products_Overview.png)
+![Products Overview](Products%20Overview.png)
 
 ---
 
@@ -181,12 +181,12 @@ DIVIDE([Net Sales] - [Previous Month Net Sales], [Previous Month Net Sales])
 
 ```
 Retail Performance Dashboard/
-├── Sales___Profitability_Overview.png
-├── Actuals_By_Month.png
-├── Actual_Vs_Budget.png
-├── Stores_Overview.png
-├── Products_Overview.png
-├── Data_Model__Semantic_Model_.png
+├── Sales & Profitability Overview.png
+├── Actuals By Month.png
+├── Actual Vs Budget.png
+├── Stores Overview.png
+├── Products Overview.png
+├── Data Model (Semantic Model).png
 └── README.md
 ```
 
