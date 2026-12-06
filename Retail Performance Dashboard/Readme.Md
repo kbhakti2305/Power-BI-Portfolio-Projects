@@ -9,17 +9,17 @@ An end-to-end, 5-page Power BI report that tracks sales, profitability, store pe
 
 ## Report Preview
 
-| Sales & Profitability Overview | Actuals By Month |
+| Data Model | Sales & Profitability Overview |
 |:---:|:---:|
-| ![Sales & Profitability Overview](Sales%20%26%20Profitability%20Overview.png) | ![Actuals By Month](Actuals%20By%20Month.png) |
+| ![Data Model](Data%20Model%20%28Semantic%20Model%29.png) | ![Sales & Profitability Overview](Sales%20%26%20Profitability%20Overview.png) |
 
-| Actual Vs Budget | Stores Overview |
+| Actuals By Month | Actual Vs Budget |
 |:---:|:---:|
-| ![Actual Vs Budget](Actual%20Vs%20Budget.png) | ![Stores Overview](Stores%20Overview.png) |
+| ![Actuals By Month](Actuals%20By%20Month.png) | ![Actual Vs Budget](Actual%20Vs%20Budget.png) |
 
-| Products Overview | Data Model |
+| Stores Overview | Products Overview |
 |:---:|:---:|
-| ![Products Overview](Products%20Overview.png) | ![Data Model](Data%20Model%20%28Semantic%20Model%29.png) |
+| ![Stores Overview](Stores%20Overview.png) | ![Products Overview](Products%20Overview.png) |
 
 ---
 
@@ -189,15 +189,6 @@ Retail Performance Dashboard/
 ├── Data Model (Semantic Model).png
 └── README.md
 ```
-
----
-
-## 9. How to Use
-
-1. Download the `.pbix` file and the data files (if shared).
-2. Open the report in Power BI Desktop.
-3. If prompted, update the data source paths to the location of the Excel files (Transform data → Data source settings).
-4. Click **Refresh**.
 
 ---
 
