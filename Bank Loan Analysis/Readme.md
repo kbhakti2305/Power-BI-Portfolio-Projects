@@ -189,6 +189,6 @@ GROUP BY CASE WHEN loan_status IN ('Fully Paid', 'Current')
 
 ## 10. Author
 
-**[Your Name]**
+**[Bhakti N Kulkarni]**
 Power BI / BI Developer
-LinkedIn: [your-linkedin-url] · GitHub: [kbhakti2305](https://github.com/kbhakti2305)
+LinkedIn: [[your-linkedin-url](https://www.linkedin.com/in/bhakti-kulkarni-5aab201b7/)] · GitHub: [kbhakti2305](https://github.com/kbhakti2305)
