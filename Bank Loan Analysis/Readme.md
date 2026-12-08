@@ -21,13 +21,13 @@ A 3-page Power BI report that tracks a bank's loan portfolio: how many loans wer
 
 ## Report Preview
 
-| Summary | Overview |
+| Data Model | Summary |
 |:---:|:---:|
-| ![Summary](Summary.png) | ![Overview](Overview%20.png) |
+| ![Data Model](Data%20Model.png) | ![Summary](Summary.png) |
 
-| Details |
-|:---:|
-| ![Details](Details.png) |
+| Overview | Details |
+|:---:|:---:|
+| ![Overview](Overview%20.png) | ![Details](Details.png) |
 
 ---
 
@@ -48,8 +48,13 @@ This report turns 38,576 loan records into an interactive dashboard that answers
 
 | Table | Description | Rows |
 |---|---|---|
-| `bank_loan` | Loan-level data: loan ID, issue date, state, loan status, term, grade, sub grade, purpose, employment length, employer title, home ownership, application type, loan amount, interest rate, instalment, DTI, total payment received | 38,576 |
+| `bank_loan_data` | Loan-level data: loan ID, member ID, issue date, state, loan status, term, grade, sub grade, purpose, employment length, employer title, home ownership, application type, annual income, loan amount, interest rate, instalment, DTI, total payment received, payment dates | 38,576 |
 | `Date Table` | Calendar table related to the loan issue date, used for MTD and MoM calculations | – |
+| `Select Measure` | Field parameter table that lets users switch the Overview charts between Amount Received, Funded Amount and Loan Applications | 3 |
+
+**Relationship:** `Date Table` → `bank_loan_data` (one-to-many, on the issue date). The `Select Measure` table is a field parameter and has no relationship. A calculated column, `Good Vs Bad Loan`, groups the loan status into Good and Bad.
+
+![Data Model](Data%20Model.png)
 
 **Loan classification**
 
@@ -101,15 +106,15 @@ This report turns 38,576 loan records into an interactive dashboard that answers
 ## 4. Key DAX Measures
 
 ```DAX
-Total Loan Applications = COUNT(bank_loan[id])
+Total Loan Applications = COUNT(bank_loan_data[id])
 
-Total Funded Amount = SUM(bank_loan[loan_amount])
+Total Funded Amount = SUM(bank_loan_data[loan_amount])
 
-Total Amount Received = SUM(bank_loan[total_payment])
+Total Amount Received = SUM(bank_loan_data[total_payment])
 
-Avg Interest Rate = AVERAGE(bank_loan[int_rate])
+Avg Interest Rate = AVERAGE(bank_loan_data[int_rate])
 
-Avg DTI = AVERAGE(bank_loan[dti])
+Avg DTI = AVERAGE(bank_loan_data[dti])
 
 MTD Funded Amount =
 TOTALMTD([Total Funded Amount], 'Date Table'[Date])
@@ -122,12 +127,12 @@ DIVIDE([MTD Funded Amount] - [PMTD Funded Amount], [PMTD Funded Amount])
 
 Good Loan Applications =
 CALCULATE([Total Loan Applications],
-    bank_loan[loan_status] IN {"Fully Paid", "Current"})
+    bank_loan_data[loan_status] IN {"Fully Paid", "Current"})
 
 Good Loan % = DIVIDE([Good Loan Applications], [Total Loan Applications])
 
 Bad Loan Applications =
-CALCULATE([Total Loan Applications], bank_loan[loan_status] = "Charged Off")
+CALCULATE([Total Loan Applications], bank_loan_data[loan_status] = "Charged Off")
 
 Bad Loan % = DIVIDE([Bad Loan Applications], [Total Loan Applications])
 ```
@@ -146,7 +151,7 @@ SELECT
     SUM(total_payment)   AS total_amount_received,
     AVG(int_rate) * 100  AS avg_interest_rate,
     AVG(dti) * 100       AS avg_dti
-FROM bank_loan;
+FROM bank_loan_data;
 
 -- Good vs bad loan split
 SELECT
@@ -155,7 +160,7 @@ SELECT
     COUNT(id)          AS applications,
     SUM(loan_amount)   AS funded_amount,
     SUM(total_payment) AS amount_received
-FROM bank_loan
+FROM bank_loan_data
 GROUP BY CASE WHEN loan_status IN ('Fully Paid', 'Current')
               THEN 'Good Loan' ELSE 'Bad Loan' END;
 ```
@@ -177,11 +182,10 @@ GROUP BY CASE WHEN loan_status IN ('Fully Paid', 'Current')
 
 - Writing SQL for KPIs, aggregations and validation
 - Writing DAX for MTD, MoM and conditional measures
-- Data modelling with a fact table and a Date table
+- Data modelling with a fact table, a Date table and a field parameter
 - Dashboard design and storytelling for business users
 - Lending risk analysis (good vs bad loans)
 
----
 
 ## 10. Author
 
